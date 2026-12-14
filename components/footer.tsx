@@ -57,25 +57,18 @@ export default function Footer() {
         { name: "Terms of Service", href: "/terms" },
       ],
     },
-    {
-      title: "Products & Solutions",
-      links: [
-        { name: "Hemant Jewellers", href: "#" },
-      ],
-    },
   ]
 
   const columns = [
     { title: "Solutions", links: footerSections[0].links },
     { title: "Industries", links: footerSections[1].links },
     { title: "Company", links: footerSections[3].links },
-    { title: "Products", links: footerSections[4].links },
   ]
 
   return (
     <footer className="relative border-t border-hairline-soft bg-ink text-bone">
       <div className="mx-auto max-w-[1240px] px-5 pb-10 pt-16 md:px-8 md:pt-20">
-        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-[1.5fr_1.2fr_1fr_1fr_0.8fr] lg:gap-8">
+        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-[1.5fr_1.2fr_1fr_1fr] lg:gap-8">
           {/* Company info */}
           <div className="space-y-6 sm:col-span-2 lg:col-span-1">
             <Link href="/" className="inline-flex items-center" aria-label="BotrixAI home">
