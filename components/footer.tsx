@@ -129,7 +129,7 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-hairline-soft pt-6 text-[12px] text-dim md:flex-row">
-          <span>© 2025 Botrix Technologies. All rights reserved.</span>
+          <span>© 2026 Botrix Technologies Pvt. Ltd. All rights reserved.</span>
           <div className="flex items-center gap-5">
             <Link href="/terms" className="transition-colors hover:text-bone">Terms</Link>
             <Link href="/privacy" className="transition-colors hover:text-bone">Privacy</Link>
